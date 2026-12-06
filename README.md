@@ -162,3 +162,7 @@ If you use this code in your research, please cite:
 
 ### Acknowledgement
 Financial support from the US Department of Agriculture and UCLA-Amazon Science Hub for Humanity and Artificial Intelligence.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
